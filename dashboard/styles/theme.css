@@ -1,0 +1,106 @@
+/* SPECTRA AI — Dark Futuristic Robotics Control Theme */
+
+.stApp {
+    background: linear-gradient(160deg, #050814 0%, #091124 55%, #0B0F1F 100%);
+    color: #E5E7EB;
+}
+
+section[data-testid="stSidebar"] {
+    background: #070B19;
+    border-right: 1px solid rgba(0, 229, 255, 0.18);
+}
+
+.spectra-header {
+    padding: 1rem 1.25rem;
+    border-radius: 12px;
+    background: rgba(13, 21, 42, 0.85);
+    border: 1px solid rgba(0, 229, 255, 0.28);
+    box-shadow: 0 0 24px rgba(0, 229, 255, 0.08);
+    margin-bottom: 1rem;
+}
+
+.spectra-title {
+    font-size: 1.85rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: #00E5FF;
+    margin: 0;
+}
+
+.spectra-subtitle {
+    font-size: 0.85rem;
+    color: #9CA3AF;
+    margin: 0.15rem 0 0 0;
+}
+
+.spectra-card {
+    background: rgba(15, 23, 42, 0.85);
+    border: 1px solid rgba(139, 92, 246, 0.28);
+    border-radius: 10px;
+    padding: 0.85rem 1rem;
+    margin-bottom: 0.75rem;
+}
+
+.spectra-card-label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #94A3B8;
+}
+
+.spectra-card-value {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #E2E8F0;
+    margin-top: 0.2rem;
+}
+
+.spectra-badge-ok {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: rgba(16, 185, 129, 0.18);
+    color: #34D399;
+    border: 1px solid rgba(16, 185, 129, 0.45);
+}
+
+.spectra-badge-warn {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: rgba(245, 158, 11, 0.18);
+    color: #FBBF24;
+    border: 1px solid rgba(245, 158, 11, 0.45);
+}
+
+.spectra-badge-err {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: rgba(239, 68, 68, 0.2);
+    color: #F87171;
+    border: 1px solid rgba(239, 68, 68, 0.5);
+}
+
+.spectra-badge-sim {
+    display: inline-block;
+    padding: 0.2rem 0.65rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    background: rgba(139, 92, 246, 0.22);
+    color: #C4B5FD;
+    border: 1px solid rgba(139, 92, 246, 0.55);
+}
+
+div.stButton > button {
+    border-radius: 8px;
+    border: 1px solid rgba(0, 229, 255, 0.35);
+    font-weight: 600;
+}
